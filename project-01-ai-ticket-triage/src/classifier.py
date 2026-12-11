@@ -57,7 +57,7 @@ def classify_ticket(
 ) -> TicketClassification:
 
     api_key = os.getenv("GEMINI_API_KEY")
-    model = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     if not api_key:
         raise ClassificationError("GEMINI_API_KEY is missing.")
@@ -124,10 +124,3 @@ def classify_ticket(
         raise ClassificationError(
             "Could not connect to the AI service."
         ) from error
-
-    if not response.text:
-        raise RuntimeError("AI returned an empty response.")
-
-    return TicketClassification.model_validate_json(
-        response.text
-    )
