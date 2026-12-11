@@ -1,7 +1,7 @@
 
 import os
 import json
-import httpx
+import httpx2
 
 from dotenv import load_dotenv
 from google.genai import errors
@@ -115,12 +115,12 @@ def classify_ticket(
         raise ClassificationError(
             "AI returned invalid classification data."
         ) from error
-    except httpx.TimeoutException as error:
+    except httpx2.TimeoutException as error:
         raise ClassificationError(
             "AI request timed out."
         ) from error
 
-    except httpx.RequestError as error:
+    except httpx2.RequestError as error:
         raise ClassificationError(
             "Could not connect to the AI service."
         ) from error

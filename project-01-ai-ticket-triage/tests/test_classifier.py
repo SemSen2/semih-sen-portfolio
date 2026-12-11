@@ -2,7 +2,7 @@
 import json
 from unittest.mock import Mock
 
-import httpx
+import httpx2
 import pytest
 
 from src.models import SupportTicket, TicketCategory
@@ -77,15 +77,28 @@ def test_empty_response(ticket, mock_client):
 
 def test_network_timeout(ticket, mock_client):
     mock_client.models.generate_content.side_effect = (
-        httpx.ReadTimeout("Simulated timeout")
+        httpx2.ReadTimeout("Simulated timeout")
     )
 
-    with pytest.raises(ClassificationError):
+    with pytest.raises(
+        ClassificationError,
+        match="AI request timed out.",
+    ):
         classify_ticket(ticket)
-
 
 def test_missing_api_key(ticket, monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
 
     with pytest.raises(ClassificationError):
+        classify_ticket(ticket)
+
+def test_connection_error(ticket, mock_client):
+    mock_client.models.generate_content.side_effect = (
+        httpx2.ConnectError("Simulated connection failure")
+    )
+
+    with pytest.raises(
+        ClassificationError,
+        match="Could not connect to the AI service.",
+    ):
         classify_ticket(ticket)
