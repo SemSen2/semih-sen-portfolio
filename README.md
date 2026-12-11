@@ -26,7 +26,7 @@ featuring:
 - Structured LLM outputs
 - SQLite persistence and database migration
 - Interactive Streamlit dashboard
-- 17 automated tests
+- 18 automated tests
 
 **Tech stack:** Python, Gemini API, Pydantic,
 SQLite, Streamlit, Pytest

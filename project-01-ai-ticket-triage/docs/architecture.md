@@ -64,7 +64,7 @@ as separate modules.
 
 ## 5. Testing Strategy
 
-The automated test suite contains 17 tests
+The automated test suite contains 18 tests
 covering classification, business rules,
 database operations and pipeline integration.
 

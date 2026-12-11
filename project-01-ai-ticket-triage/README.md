@@ -29,7 +29,7 @@ can support a structured and reviewable triage workflow.
 - Automatic database schema migration
 - Interactive support dashboard with KPIs and filters
 - API timeout, retry and error handling
-- 17 automated tests
+- 18 automated tests
 - Reproducible fictional demo data
 
 ## Application Screenshots
@@ -152,7 +152,7 @@ Run the automated test suite:
 python -m pytest tests/ -v
 ```
 
-The project currently contains 17 passing tests
+The project currently contains 18 passing tests
 covering:
 
 - Business rules and multi-label prioritization
