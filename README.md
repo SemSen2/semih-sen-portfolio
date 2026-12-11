@@ -1,32 +1,48 @@
+
 # Semih Sen – Tech Portfolio
 
-Informatics student at RWTH Aachen interested in
-the intersection of software engineering, AI,
-data analytics and business.
+Informatics student at RWTH Aachen University
+interested in the intersection of software engineering,
+artificial intelligence, data analytics and business.
 
 ## Focus Areas
 
-- Python and SQL
 - AI-powered process automation
-- Data analytics and business intelligence
-- Technical product operations
+- Python and SQL
+- Data Analytics & Business Intelligence
+- Technical Product Management
 
 ## Projects
 
-### 01 – AI Support Ticket Triage
-Status: In Development
+### 01 – AI Support Ticket Triage System
 
-An AI-assisted workflow for classifying, prioritizing
-and structuring customer support requests.
+**Status: MVP Completed**
+
+An AI-assisted support operations application
+featuring:
+
+- Multi-label ticket classification
+- Deterministic business rules
+- Structured LLM outputs
+- SQLite persistence and database migration
+- Interactive Streamlit dashboard
+- 17 automated tests
+
+**Tech stack:** Python, Gemini API, Pydantic,
+SQLite, Streamlit, Pytest
+
+[View Project](./project-01-ai-ticket-triage/)
 
 ### 02 – SaaS Analytics Dashboard
-Status: In Development
 
-A data analytics project focused on customer retention,
-churn analysis and business intelligence.
+**Status: Planned**
 
-## Approach
+A data analytics project focused on customer
+retention, churn analysis and business intelligence.
 
-I use AI-assisted development to accelerate implementation,
-while taking responsibility for architecture, business logic,
-validation and testing.
+## Development Approach
+
+I use AI-assisted development to accelerate
+implementation while focusing on understanding
+architecture, business logic, testing, debugging
+and iterative improvement.
